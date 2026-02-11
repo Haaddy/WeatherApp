@@ -1,0 +1,10 @@
+:root{
+    --bg: url('/src/img/main_bg.png');
+    --font-color: #C9E8E0;
+    --today-bg: #40666A;
+
+    --main-gradient:#CCDAFF; /* ? use 70% transparent on start and 30% on end*/
+    --blur-radius: 32px;
+
+    --border-radius: 27px
+}
