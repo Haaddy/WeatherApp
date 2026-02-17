@@ -5,4 +5,6 @@ body{
     min-height: 100vh;
     padding: 33px 26px;
     background-image: url('../img/main_bg.png');
+    font-family: "Poppins", sans-serif;
+    
 }

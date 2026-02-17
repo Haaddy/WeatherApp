@@ -1,0 +1,41 @@
+.field {
+  position: relative;
+  
+   &:has(.field__input:not(:placeholder-shown)) .field__label{
+        display: none;
+   }
+}
+
+.field__label{
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    left: 17px;
+    translate: 0 -50%;
+    font-size: 1rem;
+    font-weight: var(--fw-medium);
+    color: var(--font-color-dark);
+}
+.field__input {
+  border: none;
+  outline: none;
+
+  min-width: 220px;
+  height: 41px;
+  padding: 0 16px;
+
+  border-radius: var(--border-radius);
+
+  /* стеклянный фон */
+  background: radial-gradient(
+    circle,
+    rgb(var(--main-gradient) / 0.7) 0%,
+    rgb(var(--main-gradient) / 0.3) 100%
+  );
+
+  /* background blur */
+  backdrop-filter: blur(var(--blur-radius));
+  -webkit-backdrop-filter: blur(var(--blur-radius));
+
+  color: var(--font-color);
+}
